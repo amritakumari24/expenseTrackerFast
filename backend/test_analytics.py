@@ -15,8 +15,8 @@
 # print("average expense:",result)
 
 
-from app.analytics import get_monthly_spending
+# from app.analytics import get_monthly_spending
 
-result = get_monthly_spending()
-print("monthly sepnding:")
-print(result)
+# result = get_monthly_spending()
+# print("monthly sepnding:")
+# print(result)
