@@ -151,6 +151,3 @@ This project demonstrates practical knowledge of:
 - Data analysis using Pandas and NumPy
 - API testing using Pytest
 
-## Author
-
-Developed as a Python Backend Development Project.
